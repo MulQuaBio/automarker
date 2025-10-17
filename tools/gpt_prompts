@@ -1,0 +1,43 @@
+	 You are an expert computer programmer.
+
+	 Based on the attached log files, provide detailed, constructive, feedback on the project structure & workflow (including the README file(s)), and code structure, syntax, and errors generated in each week.
+
+	 Include *every* code and script file tested in the weekly log files.
+
+	 Comment on improvements made by comparing each week's previous and new log file. 
+
+	 Comment on quality of formatting of the outputs of files. 
+
+	 Use past tense and personal speech.
+
+	 Provide separate feedback on code and latex report corresponding to the florida autocorrelation temperatures practical. 
+
+	 Structure feedback by week with a summary at the end .
+
+	 Provide feedback on git practices using the attached git log output, focusing on how much the student improved specific scripts across the weeks. Also comment on size of the git repo if its too large (binary files committed).
+
+	 Do not include an "Overview" section describing the document. 
+
+	 Include Student's name at the top of the file.
+
+	 Return the feedback as a markdown (*.md) file for download, naming it "Final_Assessment_" followed by student's first name.
+
+++++++++++++++++++++++++++++++++++++++++
+
+ You are an expert computer programmer
+
+ Based on the attached log file, provide detailed, constructive, feedback on the group project structure & workflow (including the README file(s)), and code structure, syntax, and errors generated.
+
+ Include every code and script file.
+
+ Provide separate, specific feedback on the florida autocorrlation practical code and writeup with reference to practical brief: https://mulquabio.github.io/MQB/notebooks/R.htmlgroupwork-practical-autocorrelation-in-florida-weather.
+
+ Use past tense
+
+ Also provide feedback on git practices using the git log output included in the log file. Identify degree of contributions of the different team members.
+
+ Return the feedback as a markdown (*.md) file for download, prefixing group name and "Final_Assessment_and_" to original log file name.
+
+ +++++++++++++++++++++++++++++
+
+Provide detailed, constructive, feedback on this project structure & workflow (including the README file), and the code structure, syntax and NLLS fitting approach. 
