@@ -6,3 +6,7 @@ venv
 # Python
 *.py[co]
 __pycache__/
+
+# Ignore HTML and PDF files
+*.html
+*.pdf
