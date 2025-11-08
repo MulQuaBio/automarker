@@ -2,7 +2,7 @@
 Python script for automated testing, logging, and feedback on code submissions.
 
 Usage:
-    python feedback_new.py StudentsFile RepoPath [FileList] [--git_pull] [--git_push] [--week WEEK]
+    python feedback.py StudentsFile RepoPath [FileList] [--git_pull] [--git_push] [--week WEEK]
 
 Arguments:
     StudentsFile (str): Full path to a CSV file containing student details.
@@ -34,9 +34,9 @@ Output:
     is generated in each student's Feedback folder, summarizing the code's content and execution results.
 
 Example:
-    python feedback_new.py /path/to/students.csv /path/to/Repos --week 1
-    python feedback_new.py /path/to/students.csv /path/to/Repos /path/to/FileList.txt --week 1
-    python feedback_new.py /path/to/students.csv /path/to/Repos /path/to/FileList.txt --week all
+    python feedback.py /path/to/students.csv /path/to/Repos --week 1
+    python feedback.py /path/to/students.csv /path/to/Repos /path/to/FileList.txt --week 1
+    python feedback.py /path/to/students.csv /path/to/Repos /path/to/FileList.txt --week all
     (This will test each student's code for the specified week and generate feedback logs.)
 
 Author/Version:

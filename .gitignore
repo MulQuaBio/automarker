@@ -1,3 +1,6 @@
+# Repository ignore file
+# Ignore CSS files generated or committed by mistake
+*.css
 venv
 .idea
 

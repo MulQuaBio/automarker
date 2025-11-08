@@ -1,7 +1,6 @@
-### Final assessment of computing bootcamp coursework (4-week intensive)
+### Final assessment of (4-week) computing bootcamp
 
 * **Note**: This rubric synthesises the MulQuaBio assessment guidelines for practicals and final coursework ([mulquabio.github.io](https://mulquabio.github.io/MQB/notebooks/Appendix-Assessment.html))
-* **Bootcamp Context**: This assessment recognizes the intensive 4-week format where students rapidly acquire foundational computing skills. Expectations are calibrated for novice programmers making their first steps in scientific computing.*
 
 *Summative marking rubric (total = 100 marks)*
 
@@ -21,32 +20,31 @@
 
 #### Marking scale (bootcamp-adjusted)
 
-| Band        | Score    | Overall descriptor                                                           |
-| ----------- | -------- | ---------------------------------------------------------------------------- |
-| Distinction | 80 -- 100 | Outstanding progress; exemplary foundational computing practice for a 4-week intensive. |
-| Merit       | 70 -- 79  | Strong foundational skills; clear evidence of learning with minor areas for improvement.                        |
-| Good Pass   | 60 -- 69  | Competent basic skills with some clear areas for development.                        |
-| Pass        | 45 -- 59  | Meets minimum bootcamp standards; shows basic understanding with several areas needing work.                   |
-| Fail        | < 45     | Does not demonstrate sufficient foundational computing skills for bootcamp completion.                  |
+| Score    | Overall Criteria       |
+| -------- | ------------------------------------------------------- |
+| 80 -- 100 | Outstanding progress; exemplary foundational computing practice for a 4-week bootcamp. |
+| 70 -- 79  | Strong foundational skills; clear evidence of learning with minor areas for improvement.                        |
+| 60 -- 69  | Competent basic skills with some clear areas for development.                        |
+| 45 -- 59  | Meets minimum bootcamp standards; shows basic understanding with several areas needing work.                   |
+| < 45     | Does not demonstrate sufficient foundational computing skills for bootcamp completion.                  |
 
 ---
 
 #### Bootcamp-Specific Assessment Guidelines
 
 **Week-by-week progression expectations:**
+
 - **Week 1**: Basic file organization, simple scripts that run successfully
+
 - **Week 2**: Functions, basic error handling, meaningful commit messages  
+
 - **Week 3**: Data processing workflows, documentation habits, input validation
-- **Week 4**: Integrated analysis workflows, reproducible outputs, clear reporting
 
-**Bootcamp-appropriate standards:**
-- **Acceptable shortcuts**: Template usage and guided examples are acceptable for complex tasks
-- **Focus priorities**: Working code over perfect code; functionality over advanced elegance
-- **Git expectations**: Basic workflow competency; advanced features (branching, PRs) not required
-- **Documentation level**: Clear usage examples and basic explanations, not comprehensive troubleshooting guides
+- **Week 4 to Final Submission**: Integrated analysis workflows, reproducible outputs, clear reporting
 
-**Common beginner considerations:**
-- Be lenient on advanced programming concepts not explicitly taught
-- Prioritize evidence of learning progression over absolute technical perfection
-- Recognize that 4-week intensive learning involves rapid skill acquisition
-- Value problem-solving approach even when implementation has minor technical issues
+**Common considerations:**
+Assessment will,
+- be lenient on advanced programming concepts not explicitly taught
+- prioritize evidence of learning progression over absolute technical perfection
+- recognize that 4-week intensive learning involves rapid skill acquisition
+- value problem-solving approach even when implementation has minor technical issues
