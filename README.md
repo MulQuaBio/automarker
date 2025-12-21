@@ -1,6 +1,6 @@
 # Automarker
 
-This is an automarker developed from the ground-up to be used in conjunction with the materials contained within TheMulQuaBio. It has been designed to handle a wide variety of assignments in a number of coding languages, and to create structured output suitable for generating automated feedback for students by further extension.
+This is an automarker developed from the ground-up to be used in conjunction with the materials contained within the MulQuaBio. It has been designed to handle a wide variety of assignments in a number of coding languages, and to create structured output suitable for generating automated feedback for students by further extension.
 
 ## Dependencies
 
